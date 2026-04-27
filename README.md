@@ -25,6 +25,7 @@ git commit -m "update style.css"
 
 **Задание 6**. Отправьте изменения на удаленный репозиторий. Если будет необходимость, настройте подключения к удаленному репозиторию.
 ```sh
-git <команда подключения к удаленному репозиторию, если это было необходимо>
-git <команда отправки изменений>
+git remote remove origin
+git remote add origin https://github.com/tveiv/itpLab2.git
+git push --set-upstream origin main
 ```
